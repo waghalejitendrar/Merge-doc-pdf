@@ -1,4 +1,4 @@
-'Use Client';
+'use client';
 
 export default function ProductDetails(props: any) {
   return (

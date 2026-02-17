@@ -1,5 +1,4 @@
-// export default function AdminPage() {
-  export default function Home() {  
+export default function AdminPage() {
   return (
     <div>
       <h1>Admin Home Page</h1>
